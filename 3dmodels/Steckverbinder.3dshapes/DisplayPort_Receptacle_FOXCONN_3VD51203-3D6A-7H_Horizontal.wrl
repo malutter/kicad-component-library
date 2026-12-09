@@ -1,0 +1,93 @@
+#VRML V2.0 utf8
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.78 0.78 0.8 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -3.4724 -4.7165 0.0000, 3.4724 -4.7165 0.0000, -3.4724 1.0709 0.0000, 3.4724 1.0709 0.0000, -3.4724 -4.7165 2.5984, 3.4724 -4.7165 2.5984, -3.4724 1.0709 2.5984, 3.4724 1.0709 2.5984 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.12 0.12 0.12 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -3.1496 -4.7244 0.3150, 3.1496 -4.7244 0.3150, -3.1496 -1.5748 0.3150, 3.1496 -1.5748 0.3150, -3.1496 -4.7244 2.2835, 3.1496 -4.7244 2.2835, -3.1496 -1.5748 2.2835, 3.1496 -1.5748 2.2835 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.12 0.12 0.12 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -2.3622 -4.7283 1.1024, 2.3622 -4.7283 1.1024, -2.3622 -1.7717 1.1024, 2.3622 -1.7717 1.1024, -2.3622 -4.7283 1.4961, 2.3622 -4.7283 1.4961, -2.3622 -1.7717 1.4961, 2.3622 -1.7717 1.4961 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 2.1260 0.5906 0.0000, 2.2047 0.5906 0.0000, 2.1260 1.4567 0.0000, 2.2047 1.4567 0.0000, 2.1260 0.5906 0.0591, 2.2047 0.5906 0.0591, 2.1260 1.4567 0.0591, 2.2047 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 1.9291 0.5906 0.0000, 2.0079 0.5906 0.0000, 1.9291 1.4567 0.0000, 2.0079 1.4567 0.0000, 1.9291 0.5906 0.0591, 2.0079 0.5906 0.0591, 1.9291 1.4567 0.0591, 2.0079 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 1.7323 0.5906 0.0000, 1.8110 0.5906 0.0000, 1.7323 1.4567 0.0000, 1.8110 1.4567 0.0000, 1.7323 0.5906 0.0591, 1.8110 0.5906 0.0591, 1.7323 1.4567 0.0591, 1.8110 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 1.5354 0.5906 0.0000, 1.6142 0.5906 0.0000, 1.5354 1.4567 0.0000, 1.6142 1.4567 0.0000, 1.5354 0.5906 0.0591, 1.6142 0.5906 0.0591, 1.5354 1.4567 0.0591, 1.6142 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 1.3386 0.5906 0.0000, 1.4173 0.5906 0.0000, 1.3386 1.4567 0.0000, 1.4173 1.4567 0.0000, 1.3386 0.5906 0.0591, 1.4173 0.5906 0.0591, 1.3386 1.4567 0.0591, 1.4173 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 1.1417 0.5906 0.0000, 1.2205 0.5906 0.0000, 1.1417 1.4567 0.0000, 1.2205 1.4567 0.0000, 1.1417 0.5906 0.0591, 1.2205 0.5906 0.0591, 1.1417 1.4567 0.0591, 1.2205 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 0.9449 0.5906 0.0000, 1.0236 0.5906 0.0000, 0.9449 1.4567 0.0000, 1.0236 1.4567 0.0000, 0.9449 0.5906 0.0591, 1.0236 0.5906 0.0591, 0.9449 1.4567 0.0591, 1.0236 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 0.7480 0.5906 0.0000, 0.8268 0.5906 0.0000, 0.7480 1.4567 0.0000, 0.8268 1.4567 0.0000, 0.7480 0.5906 0.0591, 0.8268 0.5906 0.0591, 0.7480 1.4567 0.0591, 0.8268 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 0.5512 0.5906 0.0000, 0.6299 0.5906 0.0000, 0.5512 1.4567 0.0000, 0.6299 1.4567 0.0000, 0.5512 0.5906 0.0591, 0.6299 0.5906 0.0591, 0.5512 1.4567 0.0591, 0.6299 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 0.3543 0.5906 0.0000, 0.4331 0.5906 0.0000, 0.3543 1.4567 0.0000, 0.4331 1.4567 0.0000, 0.3543 0.5906 0.0591, 0.4331 0.5906 0.0591, 0.3543 1.4567 0.0591, 0.4331 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ 0.1575 0.5906 0.0000, 0.2362 0.5906 0.0000, 0.1575 1.4567 0.0000, 0.2362 1.4567 0.0000, 0.1575 0.5906 0.0591, 0.2362 0.5906 0.0591, 0.1575 1.4567 0.0591, 0.2362 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -0.0394 0.5906 0.0000, 0.0394 0.5906 0.0000, -0.0394 1.4567 0.0000, 0.0394 1.4567 0.0000, -0.0394 0.5906 0.0591, 0.0394 0.5906 0.0591, -0.0394 1.4567 0.0591, 0.0394 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -0.2362 0.5906 0.0000, -0.1575 0.5906 0.0000, -0.2362 1.4567 0.0000, -0.1575 1.4567 0.0000, -0.2362 0.5906 0.0591, -0.1575 0.5906 0.0591, -0.2362 1.4567 0.0591, -0.1575 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -0.4331 0.5906 0.0000, -0.3543 0.5906 0.0000, -0.4331 1.4567 0.0000, -0.3543 1.4567 0.0000, -0.4331 0.5906 0.0591, -0.3543 0.5906 0.0591, -0.4331 1.4567 0.0591, -0.3543 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -0.6299 0.5906 0.0000, -0.5512 0.5906 0.0000, -0.6299 1.4567 0.0000, -0.5512 1.4567 0.0000, -0.6299 0.5906 0.0591, -0.5512 0.5906 0.0591, -0.6299 1.4567 0.0591, -0.5512 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -0.8268 0.5906 0.0000, -0.7480 0.5906 0.0000, -0.8268 1.4567 0.0000, -0.7480 1.4567 0.0000, -0.8268 0.5906 0.0591, -0.7480 0.5906 0.0591, -0.8268 1.4567 0.0591, -0.7480 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -1.0236 0.5906 0.0000, -0.9449 0.5906 0.0000, -1.0236 1.4567 0.0000, -0.9449 1.4567 0.0000, -1.0236 0.5906 0.0591, -0.9449 0.5906 0.0591, -1.0236 1.4567 0.0591, -0.9449 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -1.2205 0.5906 0.0000, -1.1417 0.5906 0.0000, -1.2205 1.4567 0.0000, -1.1417 1.4567 0.0000, -1.2205 0.5906 0.0591, -1.1417 0.5906 0.0591, -1.2205 1.4567 0.0591, -1.1417 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -1.4173 0.5906 0.0000, -1.3386 0.5906 0.0000, -1.4173 1.4567 0.0000, -1.3386 1.4567 0.0000, -1.4173 0.5906 0.0591, -1.3386 0.5906 0.0591, -1.4173 1.4567 0.0591, -1.3386 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}
+Shape {
+ appearance Appearance { material Material { diffuseColor 0.85 0.7 0.3 specularColor 0.3 0.3 0.3 shininess 0.4 } }
+ geometry IndexedFaceSet { creaseAngle 0.6 coord Coordinate { point [ -1.6142 0.5906 0.0000, -1.5354 0.5906 0.0000, -1.6142 1.4567 0.0000, -1.5354 1.4567 0.0000, -1.6142 0.5906 0.0591, -1.5354 0.5906 0.0591, -1.6142 1.4567 0.0591, -1.5354 1.4567 0.0591 ] } coordIndex [ 0,2,3,1,-1, 4,5,7,6,-1, 0,1,5,4,-1, 2,6,7,3,-1, 0,4,6,2,-1, 1,3,7,5,-1 ] }
+}

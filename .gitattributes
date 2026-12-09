@@ -1,0 +1,21 @@
+# Textdateien: im Repository mit LF, in der Arbeitskopie so, wie Git es auf dem Rechner vorsieht
+# (Windows: CRLF). Kein festes eol=lf mehr, weil KiCad unter Windows mit CRLF speichert.
+* text=auto
+*.kicad_sym  text filter=kicad-supplier-data
+*.kicad_mod  text
+*.kicad_sch  text
+*.kicad_pcb  text
+
+# Preis- und Lagerfelder der Symbole (Price…, Stock…) werden beim Hochladen geleert,
+# die Arbeitskopie behaelt ihre Werte. Filter einrichten: .gitfilters\einrichten.cmd (siehe README, Git)
+
+# 3D-Modelle und Datenblaetter unveraendert speichern (keine Zeilenende-Umwandlung)
+*.step -text
+*.stp  -text
+*.wrl  -text
+*.pdf  binary
+
+# 3D-Modelle (optional mit Git LFS: "git lfs install" ausführen,
+# dann die beiden folgenden Zeilen aktivieren)
+# *.step filter=lfs diff=lfs merge=lfs -text
+# *.wrl  filter=lfs diff=lfs merge=lfs -text

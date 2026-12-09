@@ -1,0 +1,8 @@
+# KiCad Sicherungs- und Sperrdateien
+*.bak
+*-bak
+*~
+~*.lck
+_autosave-*
+*-backups/
+fp-info-cache

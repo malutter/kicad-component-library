@@ -1,0 +1,25 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "3f6a2c1e-8b4d-4e7a-9c21-5d0b7e9f1a42")
+	(paper "A4")
+	(title_block
+		(title "Titel")
+		(date "TT.MM.JJJJ")
+		(company "Firma")
+		(rev "01")
+		(comment 1 "Gezeichnet (Name)")
+		(comment 2 "Geprüft (Name)")
+		(comment 3 "Freigegeben (Name)")
+		(comment 4 "Kurzbeschreibung dieses Blatts")
+		(comment 5 "Standard")
+	)
+	(lib_symbols)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
