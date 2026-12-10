@@ -11,6 +11,8 @@ This repository contains the library only. The **KiCad Engineering Desktop** app
 [kicad-engineering-desktop](https://github.com/malutter/kicad-engineering-desktop)
 (locally `Documents\KiCad\kicad-engineering-desktop`) and is described in its README.
 
+This library was vibe-coded with the help of Claude.
+
 Version: **0.1.1** · Date: 2026-12-09 · Repository: `https://github.com/malutter/kicad-component-library` (branch `main`) ·
 local: `C:\Users\VM\Documents\KiCad\LIBRARY`
 
