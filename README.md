@@ -13,7 +13,7 @@ This repository contains the library only. The **KiCad Engineering Desktop** app
 
 This library was vibe-coded with the help of Claude.
 
-Version: **0.1.2** · Date: 2026-12-10 · Repository: `https://github.com/malutter/kicad-component-library` (branch `main`) ·
+Version: **0.1.3** · Date: 2026-12-10 · Repository: `https://github.com/malutter/kicad-component-library` (branch `main`) ·
 local: `C:\Users\VM\Documents\KiCad\LIBRARY`
 
 Note: library, file and folder names (e.g. `Widerstand`, `Kondensator`) as well as menu items of
@@ -94,7 +94,7 @@ Path variables (KiCad → *Preferences → Configure Paths*):
 
 ## Libraries
 
-20 symbol libraries with 377 symbols: 349 parts with LCSC number in 16 libraries,
+20 symbol libraries with 378 symbols: 350 parts with LCSC number in 16 libraries,
 plus the symbol-only libraries Power, Ground, Power-Flag and Mechanik.
 
 | Library | Content | Symbols | Footprints |
@@ -109,7 +109,7 @@ plus the symbol-only libraries Power, Ground, Power-Flag and Mechanik.
 | **Diode** | Schottky diodes B5819W, SDM10U45, RB521S30, BAS40 (single, -04 series, -05 common cathode, -06 common anode), SS14, SS34, SM540BF; TVS ESD5Z5V0 | 11 | D_SOD-123, D_SOD-523, SOT-23, D_SMA, D_SMB-FL (custom) |
 | **Transistor** | MOSFETs N-channel: 2N7002K, SI2302, HL3400, DMG7430LFG, AON7246E, 20N06D, AON7544, MDD50N03D, AON6354, AON6144, AON6512; P-channel: HL2303, HL3401, NX3008PBKW, AOD403, AONR21357, AO3401A | 17 | SOT-23, SOT-323_SC-70, TO-252-2, Diodes_PowerDI3333-8, TDSON-8-1 |
 | **LED** | indicator LEDs 0603 and 0805 in red, orange, yellow, green, blue, white; white 2835 OSRAM DURIS E (2700/4000 K); RGB LEDs 1616 (separate), 3227 (common cathode), 3528 (common anode), 3510 side view (common anode) | 20 | LED_0603, LED_0805, LED_OSRAM_DURIS-E-2835, LED_RGB_… (custom) |
-| **Spannungsregler** (voltage regulators) | LDO AMS1117-5.0 | 1 | SOT-223-3_TabPin2 |
+| **Spannungsregler** (voltage regulators) | LDO AMS1117-5.0; synchronous buck converter Diodes AP62600SJ-7 (4.5–18 V in, 0.6–7 V out, 6 A) | 2 | SOT-223-3_TabPin2, Diodes_V-QFN2030-12_TypeA_2x3mm_P0.5mm (custom) |
 | **Taktgeber** (clock sources) | crystals YXC/TOGNJING: 2016 16 / 24 / 25 MHz, 3225 8 / 12 / 14.7456 / 16 / 20 / 24 / 25 / 48 MHz, 32.768 kHz 3215 (watch crystal); crystal oscillators (XO, CMOS, tri-state) SCTF SX3M 3225: 7.3728 MHz (3.3 V), 14.7456 / 25 / 50 MHz (1.62–3.63 V), YXC 2016 8 MHz (1.8–3.3 V); ceramic resonators Murata CERALOCK with built-in load capacitors: CSTNE 3213 8 / 16 / 20 MHz, CSTCR 4520 7.37 MHz | 22 | Crystal_SMD_2016-4Pin, Crystal_SMD_3215-2Pin, Crystal_SMD_3225-4Pin, Oscillator_SMD_2016-4Pin_2.0x1.6mm (custom), Oscillator_SMD_3225-4Pin_3.2x2.5mm (custom), Resonator_SMD_Murata_CSTNE-3Pin_3.2x1.3mm (custom), Resonator_SMD_Murata_CSTCR_4.5x2x1.15mm |
 | **Taster** (push buttons) | tactile switches SPST: XKB TS-1187A, XUNPU TS-1088, ALPS SKRPACE010/SKRPARE010, SKQGAKE020, SKPMBHE010, Hroparts K2-1102SP (6×6), SHOU HAN TS36CA (side actuated) | 8 | SW_Push_1P1T_XKB_TS-1187A, SW_SPST_TS-1088-xR020, SW_SPST_SKQG_WithoutStem, SW_Push_1P1T_Alps_SKRP/SKPM, …_K2-1102SP, …_TS36CA (custom) |
 | **Steckverbinder** (connectors) | USB-C (HRO TYPE-C-31-M-12, Molex 105450-0101 USB 3.2), USB-A 2.0 (vertical THT, SMD, dual THT), USB-A 3.0 (SMD, dual THT), HDMI-A SMD, DisplayPort SMD, pin headers 1×10/1×15/1×20, Faston tabs 6.35 mm (TE 63849-1) | 13 | USB_C_Receptacle_…, USB_A_/USB3_A_Receptacle_…, HDMI_A_…, DisplayPort_…, PinHeader_1x10/15/20, Faston_Tab_… (custom) |
@@ -216,6 +216,8 @@ Values not given in the datasheet are marked `see datasheet`.
     USB-A/USB-C/HDMI/DisplayPort; orientation: receptacle opening points to +Y
     (board edge, marked as "PCB edge" in the footprint)
   - **Taster**: TS-1187A, K2-1102SP, SKRP, SKPM, TS36CA
+  - **Spannungsregler**: Diodes V-QFN2030-12 (Type A) 2 × 3 mm for AP62600 according to the Diodes suggested pad layout
+    (3 elongated pads PGND/VIN/SW 1.4 × 0.35 mm, other pads 0.35 × 0.6 mm, no exposed pad), custom 3D model (.wrl)
 - 3D models: `.step` from the KiCad packages. Where KiCad has no model, there are self-made,
   simplified `.wrl` models (battery holders, receptacles, push buttons, fuse holders, Faston,
   OSRAM 2835 and RGB LEDs). D_SMB-FL uses the KiCad model D_SMB, scaled flat.
@@ -354,6 +356,7 @@ Version numbers: with every new version the last digit is incremented (0.1.0 →
 
 | Version | Date | Changes |
 |---|---|---|
+| 0.1.3 | 2026-12-10 | new part: Diodes AP62600SJ-7 (LCSC C4748917), 6 A synchronous buck converter, in library Spannungsregler with custom footprint V-QFN2030-12 (Type A), custom 3D model and datasheet (378 symbols) |
 | 0.1.2 | 2026-12-10 | README: note that the library was vibe-coded with the help of Claude; corrected library and part counts (16 libraries with LCSC parts, 377 symbols) |
 | 0.1.1 | 2026-12-09 | README translated to English |
 | 0.1.0 | 2026-12-09 | first version: symbols, footprints, 3D models, datasheets, project template, drawing sheet; prices and stock levels stay local (Git filter in `.gitfilters/`, setup with `einrichten.cmd`) |
