@@ -13,7 +13,7 @@ This repository contains the library only. The **KiCad Engineering Desktop** app
 
 This library was vibe-coded with the help of Claude.
 
-Version: **0.1.1** · Date: 2026-12-09 · Repository: `https://github.com/malutter/kicad-component-library` (branch `main`) ·
+Version: **0.1.2** · Date: 2026-12-10 · Repository: `https://github.com/malutter/kicad-component-library` (branch `main`) ·
 local: `C:\Users\VM\Documents\KiCad\LIBRARY`
 
 Note: library, file and folder names (e.g. `Widerstand`, `Kondensator`) as well as menu items of
@@ -94,7 +94,8 @@ Path variables (KiCad → *Preferences → Configure Paths*):
 
 ## Libraries
 
-20 symbol libraries, 17 of them with parts (349 parts with LCSC number).
+20 symbol libraries with 377 symbols: 349 parts with LCSC number in 16 libraries,
+plus the symbol-only libraries Power, Ground, Power-Flag and Mechanik.
 
 | Library | Content | Symbols | Footprints |
 |---|---|---:|---|
@@ -353,5 +354,6 @@ Version numbers: with every new version the last digit is incremented (0.1.0 →
 
 | Version | Date | Changes |
 |---|---|---|
+| 0.1.2 | 2026-12-10 | README: note that the library was vibe-coded with the help of Claude; corrected library and part counts (16 libraries with LCSC parts, 377 symbols) |
 | 0.1.1 | 2026-12-09 | README translated to English |
 | 0.1.0 | 2026-12-09 | first version: symbols, footprints, 3D models, datasheets, project template, drawing sheet; prices and stock levels stay local (Git filter in `.gitfilters/`, setup with `einrichten.cmd`) |
