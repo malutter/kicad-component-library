@@ -11,7 +11,7 @@
 		(property "Reference" "U"
 			(at -8.382 13.716 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.778 1.778)
@@ -23,7 +23,7 @@
 		(property "Value" "FT232RQ"
 			(at -8.382 13.208 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.778 1.778)
@@ -76,7 +76,7 @@
 				)
 			)
 		)
-		(property "MPN" "FT232RQ-REEL"
+		(property "Manufacturer" "FTDI"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -87,7 +87,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "FTDI"
+		(property "MPN" "FT232RQ-REEL"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -109,28 +109,6 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Mouser" "895-FT232RQ"
 			(at 0 0 0)
 			(show_name no)
@@ -142,29 +120,7 @@
 				)
 			)
 		)
-		(property "Stock (Mouser)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "EOL"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "Mouser (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -242,6 +198,61 @@
 			)
 		)
 		(property "Height" "0.9mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (Mouser)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

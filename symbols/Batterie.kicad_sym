@@ -18,7 +18,7 @@
 		(property "Reference" "BT"
 			(at 2.794 1.778 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -29,7 +29,7 @@
 		(property "Value" "CR2032"
 			(at 2.794 -0.508 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -81,17 +81,6 @@
 				)
 			)
 		)
-		(property "MPN" "S8421-45R"
-			(at 2.794 -1.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
 		(property "Manufacturer" "Harwin"
 			(at 0 0 0)
 			(show_name no)
@@ -103,29 +92,18 @@
 				)
 			)
 		)
+		(property "MPN" "S8421-45R"
+			(at 2.794 -1.778 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
 		(property "LCSC" "C5185176"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -147,40 +125,7 @@
 				)
 			)
 		)
-		(property "Price Mouser (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (Mouser)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "Mouser (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -236,6 +181,72 @@
 			)
 		)
 		(property "Height" "5.3mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price Mouser (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (Mouser)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -373,7 +384,7 @@
 		(property "Reference" "BT"
 			(at 2.794 1.778 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -384,7 +395,7 @@
 		(property "Value" "CR2032"
 			(at 2.794 -0.508 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -436,17 +447,6 @@
 				)
 			)
 		)
-		(property "MPN" "BU2032SM-JJ-GTR"
-			(at 2.794 -1.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
 		(property "Manufacturer" "MPD (Memory Protection Devices)"
 			(at 0 0 0)
 			(show_name no)
@@ -456,6 +456,17 @@
 				(font
 					(size 1.016 1.016)
 				)
+			)
+		)
+		(property "MPN" "BU2032SM-JJ-GTR"
+			(at 2.794 -1.778 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
 			)
 		)
 		(property "LCSC" "C7091834"
@@ -469,40 +480,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -558,6 +536,50 @@
 			)
 		)
 		(property "Height" "5.3mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -695,7 +717,7 @@
 		(property "Reference" "BT"
 			(at 2.54 1.778 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -706,7 +728,7 @@
 		(property "Value" "CR2032"
 			(at 2.54 -0.508 0)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -758,17 +780,6 @@
 				)
 			)
 		)
-		(property "MPN" "BAT-HLD-001"
-			(at 2.54 -1.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 0.762 0.762)
-				)
-				(justify left)
-			)
-		)
 		(property "Manufacturer" "TE Connectivity"
 			(at 0 0 0)
 			(show_name no)
@@ -780,29 +791,18 @@
 				)
 			)
 		)
+		(property "MPN" "BAT-HLD-001"
+			(at 2.54 -1.778 0)
+			(show_name no)
+			(do_not_autoplace yes)
+			(effects
+				(font
+					(size 0.762 0.762)
+				)
+				(justify left)
+			)
+		)
 		(property "LCSC" "C7501066"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -824,40 +824,7 @@
 				)
 			)
 		)
-		(property "Price Mouser (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (Mouser)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "Mouser (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -913,6 +880,72 @@
 			)
 		)
 		(property "Height" "4.2mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price Mouser (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (Mouser)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

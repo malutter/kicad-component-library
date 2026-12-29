@@ -14,6 +14,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -23,6 +24,7 @@
 		)
 		(property "Value" "1K"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -48,15 +50,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C275428.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 1kΩ@100MHz ±25% 200mA 700mΩ DCR 0402, TDK MMZ1005Y102CT000"
 			(at 0 0 0)
 			(effects
@@ -66,7 +59,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "MMZ1005Y102CT000"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C275428.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -84,25 +77,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "MMZ1005Y102CT000"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C275428"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -120,34 +104,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price Mouser (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (Mouser)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Lifecycle Source" "Mouser (04.12.2026)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -158,6 +115,7 @@
 		)
 		(property "Package" "0402"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -185,6 +143,7 @@
 		)
 		(property "Rated Current" "200mA"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -220,6 +179,60 @@
 			)
 		)
 		(property "Height" "0.50mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price Mouser (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (Mouser)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -310,6 +323,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -319,6 +333,7 @@
 		)
 		(property "Value" "600R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -344,15 +359,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C88976.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 600Ω@100MHz ±25% 200mA 650mΩ DCR 0603, muRata BLM18BD601SN1D"
 			(at 0 0 0)
 			(effects
@@ -362,7 +368,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "BLM18BD601SN1D"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C88976.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -380,25 +386,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "BLM18BD601SN1D"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C88976"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -416,34 +413,7 @@
 				(hide yes)
 			)
 		)
-		(property "Price Mouser (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (Mouser)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Lifecycle Source" "Mouser (04.12.2026)"
 			(at 0 0 0)
 			(effects
 				(font
@@ -454,6 +424,7 @@
 		)
 		(property "Package" "0603"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -481,6 +452,7 @@
 		)
 		(property "Rated Current" "200mA"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -516,6 +488,60 @@
 			)
 		)
 		(property "Height" "0.80mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price Mouser (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (Mouser)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -606,6 +632,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -615,6 +642,7 @@
 		)
 		(property "Value" "1K"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -640,15 +668,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C19633888.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 1kΩ@100MHz ±25% 100mA 600mΩ DCR 0603, INPAQ MCB1608S102CBP"
 			(at 0 0 0)
 			(effects
@@ -658,7 +677,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "MCB1608S102CBP"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C19633888.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -676,25 +695,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "MCB1608S102CBP"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C19633888"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -712,17 +722,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "0603"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -750,6 +752,7 @@
 		)
 		(property "Rated Current" "100mA"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -785,6 +788,42 @@
 			)
 		)
 		(property "Height" "0.80mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -875,6 +914,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -884,6 +924,7 @@
 		)
 		(property "Value" "600R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -909,15 +950,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C133937.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 600Ω@100MHz ±25% 500mA 500mΩ DCR 0603, TAI-TECH FCM1608KF-601T05"
 			(at 0 0 0)
 			(effects
@@ -927,7 +959,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "FCM1608KF-601T05"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C133937.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -945,25 +977,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "FCM1608KF-601T05"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C133937"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -981,17 +1004,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "0603"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1019,6 +1034,7 @@
 		)
 		(property "Rated Current" "500mA"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1054,6 +1070,42 @@
 			)
 		)
 		(property "Height" "0.80mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1144,6 +1196,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1153,6 +1206,7 @@
 		)
 		(property "Value" "600R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1178,15 +1232,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C304318.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 600Ω@100MHz ±25% 1A 200mΩ DCR 0603, TAI-TECH HCB1608KF-601T10"
 			(at 0 0 0)
 			(effects
@@ -1196,7 +1241,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "HCB1608KF-601T10"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C304318.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1214,25 +1259,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "HCB1608KF-601T10"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C304318"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1250,17 +1286,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "0603"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1288,6 +1316,7 @@
 		)
 		(property "Rated Current" "1A"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1323,6 +1352,42 @@
 			)
 		)
 		(property "Height" "0.80mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1413,6 +1478,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1422,6 +1488,7 @@
 		)
 		(property "Value" "330R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1447,15 +1514,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C356973.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 330Ω@100MHz ±25% 2A 100mΩ DCR 0603, TAI-TECH HCB1608KF-331T20"
 			(at 0 0 0)
 			(effects
@@ -1465,7 +1523,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "HCB1608KF-331T20"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C356973.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1483,25 +1541,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "HCB1608KF-331T20"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C356973"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1519,17 +1568,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "0603"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1557,6 +1598,7 @@
 		)
 		(property "Rated Current" "2A"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1592,6 +1634,42 @@
 			)
 		)
 		(property "Height" "0.80mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1682,6 +1760,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1691,6 +1770,7 @@
 		)
 		(property "Value" "120R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1716,15 +1796,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C353920.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 120Ω@100MHz ±25% 3A 100mΩ DCR 0603, TAI-TECH HCB1608KF-121T30"
 			(at 0 0 0)
 			(effects
@@ -1734,7 +1805,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "HCB1608KF-121T30"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C353920.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -1752,25 +1823,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "HCB1608KF-121T30"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C353920"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1788,17 +1850,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "0603"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1826,6 +1880,7 @@
 		)
 		(property "Rated Current" "3A"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1861,6 +1916,42 @@
 			)
 		)
 		(property "Height" "0.80mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -1951,6 +2042,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1960,6 +2052,7 @@
 		)
 		(property "Value" "120R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1985,15 +2078,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C304323.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 120Ω@100MHz ±25% 5A 20mΩ DCR 0805, TAI-TECH HCB2012KF-121T50"
 			(at 0 0 0)
 			(effects
@@ -2003,7 +2087,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "HCB2012KF-121T50"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C304323.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2021,25 +2105,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "HCB2012KF-121T50"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C304323"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -2057,17 +2132,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "0805"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2095,6 +2162,7 @@
 		)
 		(property "Rated Current" "5A"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2130,6 +2198,42 @@
 			)
 		)
 		(property "Height" "0.85mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -2220,6 +2324,7 @@
 		(on_board yes)
 		(property "Reference" "FB"
 			(at -2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -2229,6 +2334,7 @@
 		)
 		(property "Value" "120R"
 			(at -2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -2254,15 +2360,6 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C2858475.pdf"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Description" "Ferrite Bead 120Ω@100MHz ±25% 8A 10mΩ DCR 1812, YJYCOIN YI453215U121-8R0T"
 			(at 0 0 0)
 			(effects
@@ -2272,7 +2369,7 @@
 				(hide yes)
 			)
 		)
-		(property "MPN" "YI453215U121-8R0T"
+		(property "Datasheet URL" "https://www.lcsc.com/datasheet/C2858475.pdf"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2290,25 +2387,16 @@
 				(hide yes)
 			)
 		)
+		(property "MPN" "YI453215U121-8R0T"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
 		(property "LCSC" "C2858475"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
-		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font
@@ -2326,17 +2414,9 @@
 				(hide yes)
 			)
 		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
-			(at 0 0 0)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(hide yes)
-			)
-		)
 		(property "Package" "1812"
 			(at 2.286 -0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2364,6 +2444,7 @@
 		)
 		(property "Rated Current" "8A"
 			(at 2.286 0.508 90)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2399,6 +2480,42 @@
 			)
 		)
 		(property "Height" "1.50mm"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(hide yes)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(effects
 				(font

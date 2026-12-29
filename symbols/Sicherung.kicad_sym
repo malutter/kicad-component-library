@@ -17,7 +17,7 @@
 		(property "Reference" "F"
 			(at -2.032 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -27,7 +27,7 @@
 		(property "Value" "Fuse 5x20"
 			(at 2.032 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -78,7 +78,7 @@
 				)
 			)
 		)
-		(property "MPN" "PTF-77"
+		(property "Manufacturer" "XFCN"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -89,7 +89,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN"
+		(property "MPN" "PTF-77"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -111,40 +111,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -211,6 +178,50 @@
 			)
 		)
 		(property "Height" "15mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -323,7 +334,7 @@
 		(property "Reference" "F"
 			(at -2.032 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -333,7 +344,7 @@
 		(property "Value" "10mm Car-Fuse"
 			(at 2.032 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -384,7 +395,7 @@
 				)
 			)
 		)
-		(property "MPN" "XF-508P-B-B"
+		(property "Manufacturer" "XFCN"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -395,7 +406,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "XFCN"
+		(property "MPN" "XF-508P-B-B"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -417,40 +428,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -517,6 +495,50 @@
 			)
 		)
 		(property "Height" "7.35mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -629,7 +651,7 @@
 		(property "Reference" "F"
 			(at -2.54 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -639,7 +661,7 @@
 		(property "Value" "0.5A"
 			(at 0 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -690,7 +712,7 @@
 				)
 			)
 		)
-		(property "MPN" "mSMD050-60V"
+		(property "Manufacturer" "TECHFUSE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -701,7 +723,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECHFUSE"
+		(property "MPN" "mSMD050-60V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -723,40 +745,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -770,7 +759,7 @@
 		(property "Package" "1812"
 			(at 2.286 -0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -803,7 +792,7 @@
 		(property "Max Working Voltage" "60V"
 			(at 2.286 0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -889,6 +878,50 @@
 			)
 		)
 		(property "Height" "see datasheet"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1013,7 +1046,7 @@
 		(property "Reference" "F"
 			(at -2.54 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1023,7 +1056,7 @@
 		(property "Value" "1.25A"
 			(at 0 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1074,7 +1107,7 @@
 				)
 			)
 		)
-		(property "MPN" "mSMD125"
+		(property "Manufacturer" "TECHFUSE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1085,7 +1118,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "TECHFUSE"
+		(property "MPN" "mSMD125"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1107,40 +1140,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1154,7 +1154,7 @@
 		(property "Package" "1812"
 			(at 2.286 -0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1187,7 +1187,7 @@
 		(property "Max Working Voltage" "16V"
 			(at 2.286 0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1273,6 +1273,50 @@
 			)
 		)
 		(property "Height" "1.30mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1397,7 +1441,7 @@
 		(property "Reference" "F"
 			(at -2.54 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1407,7 +1451,7 @@
 		(property "Value" "1A"
 			(at 0 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1458,7 +1502,7 @@
 				)
 			)
 		)
-		(property "MPN" "1206L100/30NR"
+		(property "Manufacturer" "LUTE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1469,7 +1513,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "LUTE"
+		(property "MPN" "1206L100/30NR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1491,40 +1535,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1538,7 +1549,7 @@
 		(property "Package" "1206"
 			(at 2.286 -0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1571,7 +1582,7 @@
 		(property "Max Working Voltage" "30V"
 			(at 2.286 0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1657,6 +1668,50 @@
 			)
 		)
 		(property "Height" "1.40mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1781,7 +1836,7 @@
 		(property "Reference" "F"
 			(at -2.54 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1791,7 +1846,7 @@
 		(property "Value" "2.5A"
 			(at 0 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -1842,7 +1897,7 @@
 				)
 			)
 		)
-		(property "MPN" "1812L250/30GR"
+		(property "Manufacturer" "LUTE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1853,7 +1908,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "LUTE"
+		(property "MPN" "1812L250/30GR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1875,40 +1930,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1922,7 +1944,7 @@
 		(property "Package" "1812"
 			(at 2.286 -0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -1955,7 +1977,7 @@
 		(property "Max Working Voltage" "30V"
 			(at 2.286 0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2041,6 +2063,50 @@
 			)
 		)
 		(property "Height" "1.50mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2165,7 +2231,7 @@
 		(property "Reference" "F"
 			(at -2.54 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -2175,7 +2241,7 @@
 		(property "Value" "2A"
 			(at 0 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -2226,7 +2292,7 @@
 				)
 			)
 		)
-		(property "MPN" "ASMD1812-200-30V"
+		(property "Manufacturer" "JDTfuse"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2237,7 +2303,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "JDTfuse"
+		(property "MPN" "ASMD1812-200-30V"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2259,40 +2325,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2306,7 +2339,7 @@
 		(property "Package" "1812"
 			(at 2.286 -0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2339,7 +2372,7 @@
 		(property "Max Working Voltage" "30V"
 			(at 2.286 0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2425,6 +2458,50 @@
 			)
 		)
 		(property "Height" "1.50mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2549,7 +2626,7 @@
 		(property "Reference" "F"
 			(at -2.54 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -2559,7 +2636,7 @@
 		(property "Value" "5A"
 			(at 0 0 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 1.016 1.016)
@@ -2610,7 +2687,7 @@
 				)
 			)
 		)
-		(property "MPN" "2920L500/30GR"
+		(property "Manufacturer" "LUTE"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2621,7 +2698,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "LUTE"
+		(property "MPN" "2920L500/30GR"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2643,40 +2720,7 @@
 				)
 			)
 		)
-		(property "Price (EUR, 100 pcs)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Stock (LCSC)" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
 		(property "Lifecycle" "Mass Production"
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(hide yes)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Lifecycle Source" "LCSC (04.12.2026)"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2690,7 +2734,7 @@
 		(property "Package" "2920"
 			(at 2.286 -0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2723,7 +2767,7 @@
 		(property "Max Working Voltage" "30V"
 			(at 2.286 0.508 90)
 			(show_name no)
-			(do_not_autoplace no)
+			(do_not_autoplace yes)
 			(effects
 				(font
 					(size 0.762 0.762)
@@ -2809,6 +2853,50 @@
 			)
 		)
 		(property "Height" "1.60mm"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Modified" "2026-12-29 11:35"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Price LCSC (EUR, 100 pcs)" ""
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+			)
+		)
+		(property "Stock (LCSC)" ""
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)

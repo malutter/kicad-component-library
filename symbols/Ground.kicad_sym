@@ -58,6 +58,24 @@
 				(hide yes)
 			)
 		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "ki_keywords" "global power ground GND"
 			(at 0 0 0)
 			(effects
@@ -160,6 +178,24 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name CGND, chassis ground"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 10:58"
 			(at 0 0 0)
 			(effects
 				(font
@@ -278,6 +314,24 @@
 				(hide yes)
 			)
 		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "ki_keywords" "global power ground AGND"
 			(at 0 0 0)
 			(effects
@@ -388,6 +442,24 @@
 				(hide yes)
 			)
 		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(property "ki_keywords" "global power ground DGND"
 			(at 0 0 0)
 			(effects
@@ -490,6 +562,24 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name BATGND, battery ground"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Created" "2026-12-29 10:58"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Modified" "2026-12-29 10:58"
 			(at 0 0 0)
 			(effects
 				(font
